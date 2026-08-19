@@ -60,16 +60,16 @@ public class App {
                     ticket = new Ticket(movieName, price);
                     break;
                 case 2:
-                    ticket = new SeniorTicket(movieName, price, 30.00);
+                    ticket = new SeniorTicket(movieName, price);
                     break;
                 case 3:
-                    ticket = new StudentTicket(movieName, price, 35.00);
+                    ticket = new StudentTicket(movieName, price);
                     break;
                 case 4:
                     ticket = new Premium3DTicket(movieName, price);
                     break;
                 case 5:
-                    ticket = new ChildTicket(movieName, price, 50.00);
+                    ticket = new ChildTicket(movieName, price);
                     break;
                 default:
                     System.out.println("Invalid ticket type selected.");

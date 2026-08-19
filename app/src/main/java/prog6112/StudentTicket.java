@@ -9,9 +9,8 @@ public class StudentTicket extends Ticket {
         return basePrice - (basePrice * discountPercentage / 100);
     }
 
-    public StudentTicket(String movieName, double basePrice, double discountPercentage) {
+    public StudentTicket(String movieName, double basePrice) {
         super(movieName, basePrice);
-        this.discountPercentage = discountPercentage;
     }
 
 }

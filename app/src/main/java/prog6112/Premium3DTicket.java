@@ -7,10 +7,11 @@ public class Premium3DTicket extends Ticket {
 
     public Premium3DTicket(String movieName, double basePrice) {
         super(movieName, basePrice);
-        this.premiumPrice = getPremium();
+        this.premiumPrice = getPrice();
     }
 
-    public double getPremium(){
+    @Override
+    public double getPrice(){
         premiumPrice = super.getPrice() + surcharge;
         return premiumPrice;
     }
